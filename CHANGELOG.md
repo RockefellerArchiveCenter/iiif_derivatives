@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.6](https://github.com/RockefellerArchiveCenter/iiif_derivatives/compare/v1.1.5...v1.1.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([dede2a2](https://github.com/RockefellerArchiveCenter/iiif_derivatives/commit/dede2a2e7c531d2fc22a6664eb1f482728efc082))
+* **deps:** Scheduled dependency updates ([dede2a2](https://github.com/RockefellerArchiveCenter/iiif_derivatives/commit/dede2a2e7c531d2fc22a6664eb1f482728efc082))
+* **deps:** Scheduled dependency updates ([e3d0b43](https://github.com/RockefellerArchiveCenter/iiif_derivatives/commit/e3d0b43cddde51c6996d1bb7269df632ea31e6c2))
+* **deps:** Scheduled dependency updates ([e3d0b43](https://github.com/RockefellerArchiveCenter/iiif_derivatives/commit/e3d0b43cddde51c6996d1bb7269df632ea31e6c2))
+* **deps:** Scheduled dependency updates ([088f1b2](https://github.com/RockefellerArchiveCenter/iiif_derivatives/commit/088f1b25a4ca1d6f9fa012090a466ff482effa07))
+
 ## [1.1.5](https://github.com/RockefellerArchiveCenter/iiif_derivatives/compare/v1.1.4...v1.1.5) (2026-11-19)
 
 
